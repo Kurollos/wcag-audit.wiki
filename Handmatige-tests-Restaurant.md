@@ -44,10 +44,10 @@
 * Stappen:
 * Open NVDA Insert + F7 → tab Landmarks
 * Controleer op semantische HTML5-elementen:
-* <header>
-* <nav>
-* <main>
-* <footer>
+* header
+* nav
+* main
+* footer
 * Controleer ARIA-rollen indien nodig: role="navigation", role="main", etc.
 * Luister of de landmarks correct worden aangekondigd en of navigatie tussen landmarks logisch is.
 * Observaties / Resultaten:
