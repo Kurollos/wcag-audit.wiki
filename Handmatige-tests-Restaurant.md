@@ -1,0 +1,1 @@
+Ik heb gebruik gemaakt van de devtools lighthouse via keyboard en om dat te laten werken is om op CTRL + SHIFT + I te gelijk te drukken en dan verschijnt de devtools maar het is veel schuiner
