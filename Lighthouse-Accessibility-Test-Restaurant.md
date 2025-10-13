@@ -1,3 +1,4 @@
 Welcome bij de wcag-audit wiki!
 ![IMG_6821](https://github.com/user-attachments/assets/2fec75ba-5761-427f-af70-b45f22f05baa)
-Het Lighthouse Accessibility-rapport van de website Saint Morris scoort 90%, wat zeer goed is. Het enige verbeterpunt is dat sommige afbeeldingen geen alt-attribuut hebben. Verder is alles uitstekend: het <html>-element heeft een correcte lang-instelling, links hebben duidelijke namen, lijsten en koppen zijn goed opgebouwd, knoppen zijn groot genoeg voor touch, en er is geen overbodige alt-tekst. Dus de accessibility voor deze site is goed
+Het Lighthouse Accessibility-rapport van de website Saint Morris scoort 90%, wat zeer goed is. Vrijwel alle toegankelijkheidscriteria zijn behaald: de pagina heeft een juiste titel en taalinstelling, alle knoppen en links hebben toegankelijke namen, kleuren hebben voldoende contrast, en de structuur van lijsten en koppen is correct opgebouwd. De touch-elementen zijn goed bedienbaar, er wordt geen beperking op inzoomen toegepast, en afbeeldingen bevatten geen overbodige alt-teksten.
+Het enige verbeterpunt is dat sommige afbeeldingen nog een alt-attribuut missen.
