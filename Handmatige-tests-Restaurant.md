@@ -1,5 +1,4 @@
-* 1. Lighthouse Accessibility Audit (DevTools)
-
+*** 1. Lighthouse Accessibility Audit (DevTools)**
 * Doel: Automatische beoordeling van toegankelijkheid via Chrome DevTools Lighthouse.
   Stappen:
 * Open Chrome en ga naar de website.
@@ -14,7 +13,7 @@
 * Bekijk de resultaten: noteer problemen zoals ontbrekende alt-teksten, kleurcontrast, labels, etc.
 
 
-* 2. Test van interactieve elementen
+*** 2. Test van interactieve elementen**
 
 * Doel: Controleren of alle interactieve elementen toegankelijk zijn via toetsenbord en screen reader.
 * Stappen:
@@ -27,7 +26,7 @@
 * Formuliervelden een bijbehorend label hebben
 * Observaties / Resultaten:
 
-* 3. Test van headings
+*** 3. Test van headings**
 
 * Doel: Controleren of de pagina een logische en hiërarchische structuur heeft.
 * Stappen:
@@ -39,7 +38,7 @@
 * Observaties / Resultaten:
 * [Vul hier observaties in]
 
-* 4. Test van landmarks
+*** 4. Test van landmarks**
 
 * Doel: Controleren of de pagina landmarks gebruikt voor logische navigatie en structuur.
 * Stappen:
@@ -53,7 +52,7 @@
 * Luister of de landmarks correct worden aangekondigd en of navigatie tussen landmarks logisch is.
 * Observaties / Resultaten:
 
-* 5. Handmatige toetsenbord- en screen reader checks
+*** 5. Handmatige toetsenbord- en screen reader checks**
 
 * Controleer dat alle functies bereikbaar zijn zonder muis.
 * Test foutmeldingen bij formulieren of dynamische updates (modals, popups).
