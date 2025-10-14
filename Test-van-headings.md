@@ -1,0 +1,3 @@
+Test van headings
+
+Het doel is om te controleren of de pagina een logische en hiërarchische structuur heeft met correcte headings. Gebruik NVDA om door de headings te navigeren: druk op H om naar de volgende heading te gaan en Shift + H om terug te gaan. Controleer of de volgorde van headings logisch is, bijvoorbeeld van h1 naar h2 naar h3, en dat er geen koppen worden overgeslagen. Noteer eventuele hiërarchieproblemen of ontbrekende headings, evenals je observaties en resultaten.
