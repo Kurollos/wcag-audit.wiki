@@ -1,0 +1,3 @@
+**Test van landmarks**
+
+Het doel van deze stap is om te controleren of de pagina landmarks gebruikt voor een logische navigatie en structuur. Open de lijst met landmarks in NVDA door Insert + F7 te gebruiken en ga naar de tab Landmarks. Controleer of de pagina gebruikmaakt van semantische HTML5-elementen zoals header, nav, main en footer. Controleer daarnaast ARIA-rollen indien nodig, zoals role="navigation" of role="main". Luister of de landmarks correct worden aangekondigd en of de navigatie tussen landmarks logisch verloopt. Noteer je observaties en resultaten.
