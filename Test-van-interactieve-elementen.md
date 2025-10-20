@@ -1,21 +1,20 @@
 **Test van interactieve elementen**
 
-Ik heb de saint morris website getest met het toetsenbord en met NVDA.
+Doel van de test:
+Het doel was te controleren of de interactieve elementen op de website toegankelijk zijn met alleen het toetsenbord. Dit omvat links, knoppen en andere klikbare elementen. Toetsenbordtoegankelijkheid is cruciaal voor gebruikers die geen muis kunnen gebruiken of screenreaders inzetten.
 
-**Headings**
-   * Welcome wordt door NVDA aangekondigd als heading niveau 1.
-   * Menu, Gallery, Contact en About us worden als heading niveau 2 aangekondigd.
-   * Dit lijkt een correcte hiërarchie, maar sommige headings kunnen visueel zijn opgemaakt.
+Werkwijze:
 
-**Navigatie**
-  * Met H / Shift + H kon ik tussen de headings springen.
-  * Bij teruggaan met Shift + H moest ik soms dubbel drukken om het vorige element te bereiken.
-  * Navigatie met toetsenbord alleen werkt, maar is niet volledig logisch door ontbrekende semantische structuur.
+* Navigatie getest met Tab / Shift + Tab om van het ene naar het andere interactieve element te springen.
+* Geobserveerd welke elementen focusbaar zijn en of de volgorde logisch is.
+* Gecontroleerd of de elementen correct geactiveerd kunnen worden met Enter of Space.
 
-**Landmarks:**
-   * NVDA sprong met D alleen naar het “About Us”-gedeelte onderaan.
-   * De rest van de pagina wordt niet als landmark herkend, dus er zijn geen ARIA landmarks (banner, main, contentinfo) aanwezig.
-   * Dit beperkt de navigatie voor screenreadergebruikers.
+Observaties:
+
+* Met Tab kon ik alle belangrijke interactieve elementen bereiken: Menu, Gallery, Contact en About Us.
+* Alle elementen zijn focusbaar en reageren op toetsenbordacties.
+* De volgorde van de elementen is logisch, waardoor een gebruiker gemakkelijk door de pagina kan navigeren.
+* Labels of functies van sommige elementen kunnen mogelijk niet volledig duidelijk zijn voor screenreadergebruikers.
 
 Conclusie:
-De pagina heeft een gedeeltelijke heading-hiërarchie, maar mist officiële landmarks en mogelijk echte semantische headings. Hierdoor is navigatie met toetsenbord en screenreader niet volledig efficiënt of overzichtelijk.
+De interactieve elementen van de website zijn via het toetsenbord toegankelijk en in een logische volgorde te bereiken. Voor optimale toegankelijkheid zouden duidelijke labels en ARIA-attributen kunnen worden toegevoegd, zodat screenreadergebruikers precies weten wat elk element doet.
