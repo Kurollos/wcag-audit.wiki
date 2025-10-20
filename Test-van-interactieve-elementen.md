@@ -1,13 +1,21 @@
 **Test van interactieve elementen**
 
-Het doel van deze stap is om te controleren of alle interactieve elementen toegankelijk zijn via toetsenbord en screen reader.
-Navigeer door de website met Tab en Shift + Tab om alle interactieve elementen te bereiken. Controleer of elk element een duidelijke focusindicator heeft.
-![IMG_6848](https://github.com/user-attachments/assets/796acb2d-b04f-4eac-9776-a8f8711c8529)
-![IMG_6847](https://github.com/user-attachments/assets/f3fc9284-0a66-4771-987a-ef5ab6af8107)
+Ik heb de saint morris website getest met het toetsenbord en met NVDA.
 
-Activeer de elementen met Enter of Spatie. 
-![IMG_6849](https://github.com/user-attachments/assets/bb3ccbe3-a3a1-4bec-bb3b-c7c11d6b7e8a)
+**Headings**
+   * Welcome wordt door NVDA aangekondigd als heading niveau 1.
+   * Menu, Gallery, Contact en About us worden als heading niveau 2 aangekondigd.
+   * Dit lijkt een correcte hiërarchie, maar sommige headings kunnen visueel zijn opgemaakt.
 
-Luister met NVDA of de links een duidelijke naam hebben, knoppen correct worden aangekondigd en formuliervelden een bijbehorend label hebben. Noteer je observaties en resultaten van deze controles.
-<img width="959" height="474" alt="image" src="https://github.com/user-attachments/assets/a03f23b5-35f8-45eb-88b1-5617ef84fb04" />
-<img width="959" height="419" alt="image" src="https://github.com/user-attachments/assets/dbc7a142-b1fa-4e5b-8232-d7c32afdb458" />
+**Navigatie**
+  * Met H / Shift + H kon ik tussen de headings springen.
+  * Bij teruggaan met Shift + H moest ik soms dubbel drukken om het vorige element te bereiken.
+  * Navigatie met toetsenbord alleen werkt, maar is niet volledig logisch door ontbrekende semantische structuur.
+
+**Landmarks:**
+   * NVDA sprong met D alleen naar het “About Us”-gedeelte onderaan.
+   * De rest van de pagina wordt niet als landmark herkend, dus er zijn geen ARIA landmarks (banner, main, contentinfo) aanwezig.
+   * Dit beperkt de navigatie voor screenreadergebruikers.
+
+Conclusie:
+De pagina heeft een gedeeltelijke heading-hiërarchie, maar mist officiële landmarks en mogelijk echte semantische headings. Hierdoor is navigatie met toetsenbord en screenreader niet volledig efficiënt of overzichtelijk.
