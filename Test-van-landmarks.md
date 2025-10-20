@@ -1,3 +1,17 @@
 **Test van landmarks**
+Doel van de test:
+Het doel was om te controleren of de website ARIA landmarks gebruikt. Landmarks helpen gebruikers met een screenreader om snel naar belangrijke secties te springen, zoals de banner, het hoofdgedeelte of de footer.
 
-Het doel van deze stap is om te controleren of de pagina landmarks gebruikt voor een logische navigatie en structuur. Open de lijst met landmarks in NVDA door Insert + F7 te gebruiken en ga naar de tab Landmarks. Controleer of de pagina gebruikmaakt van semantische HTML5-elementen zoals header, nav, main en footer. Controleer daarnaast ARIA-rollen indien nodig, zoals role="navigation" of role="main". Luister of de landmarks correct worden aangekondigd en of de navigatie tussen landmarks logisch verloopt. Noteer je observaties en resultaten.
+Werkwijze:
+
+* Navigatie getest met D / Shift + D op het toetsenbord om naar de volgende of vorige landmark te springen.
+* Ook gecontroleerd via de Elements List in NVDA om een overzicht van aanwezige landmarks te krijgen.
+
+Observaties:
+
+* Tijdens de test sprong NVDA bij D naar het “About Us”-gedeelte onderaan de pagina.
+* Andere secties zoals “Welcome”, “Menu” en “Gallery” werden niet als landmark herkend.
+* De pagina bevat dus vrijwel geen ARIA landmarks zoals banner, main of contentinfo.
+
+Conclusie:
+De beperkte aanwezigheid van landmarks bemoeilijkt het navigeren voor screenreadergebruikers, omdat zij niet snel kunnen springen naar belangrijke inhoud. Het implementeren van landmarks zou de toegankelijkheid van de website aanzienlijk verbeteren.
