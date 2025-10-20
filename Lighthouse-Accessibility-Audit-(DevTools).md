@@ -1,6 +1,8 @@
 **Lighthouse Accessibility Audit (DevTools)**
 
-<img width="296" height="139" alt="image" src="https://github.com/user-attachments/assets/525c4173-a959-48f4-a711-3abf8cb752e4" />
+<img width="296" height="139" alt="image" src="https://github.com/user-attachments/assets/525c4173-a959-48f4-a711-3abf8cb752e4" /> 
+<img width="957" height="440" alt="image" src="https://github.com/user-attachments/assets/f8333e27-6760-450a-970a-4d7b099ae506" />
+
 Het doel van deze stap is om een automatische beoordeling van de toegankelijkheid van de website uit te voeren met Chrome DevTools Lighthouse. Open eerst Chrome en ga naar de website die je wilt testen. Open vervolgens DevTools door tegelijkertijd Ctrl + Shift + I te drukken. Dock DevTools aan de rechterkant of onderkant van het scherm via het 3-puntjes-menu door Dock side te kiezen. Ga daarna naar het tabblad Lighthouse. 
 
 <img width="224" height="150" alt="image" src="https://github.com/user-attachments/assets/e902bab3-e665-4294-9d0b-9a5908e70bb3" />
