@@ -6,4 +6,6 @@
 Het doel van deze stap is om een automatische beoordeling van de toegankelijkheid van de website uit te voeren met Chrome DevTools Lighthouse. Open eerst Chrome en ga naar de website die je wilt testen. Open vervolgens DevTools door tegelijkertijd Ctrl + Shift + I te drukken. Dock DevTools aan de rechterkant of onderkant van het scherm via het 3-puntjes-menu door Dock side te kiezen. Ga daarna naar het tabblad Lighthouse. 
 
 <img width="224" height="150" alt="image" src="https://github.com/user-attachments/assets/e902bab3-e665-4294-9d0b-9a5908e70bb3" />
-Gebruik Ctrl + ] of de Tab-toets om tussen tabbladen te schakelen. Selecteer de categorie Accessibility en kies het apparaattype, bijvoorbeeld Desktop of Mobile. Start de audit door te navigeren met Tab en Enter. Bekijk vervolgens de resultaten en noteer problemen zoals ontbrekende alt-teksten, onvoldoende kleurcontrast of ontbrekende labels.
+![IMG_6844](https://github.com/user-attachments/assets/5bb941b6-4689-4764-8313-09e1b8abb747)
+Gebruik Ctrl + ] of de Tab-toets om tussen tabbladen te schakelen. Selecteer de categorie Accessibility en kies het apparaattype, bijv
+oorbeeld Desktop of Mobile. Start de audit door te navigeren met Tab en Enter. Bekijk vervolgens de resultaten en noteer problemen zoals ontbrekende alt-teksten, onvoldoende kleurcontrast of ontbrekende labels.
