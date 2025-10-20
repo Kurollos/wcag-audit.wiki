@@ -1,4 +1,5 @@
 **Test van landmarks**
+
 Doel van de test:
 Het doel was om te controleren of de website ARIA landmarks gebruikt. Landmarks helpen gebruikers met een screenreader om snel naar belangrijke secties te springen, zoals de banner, het hoofdgedeelte of de footer.
 
